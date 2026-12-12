@@ -6,12 +6,38 @@ Notes, summaries, and demo code from **CS50x 2026** (Harvard University's introd
 
 ### Lecture 0 — Scratch
 
-- [Artificial Intelligence chapter — notes + vocabulary](lecture-0-scratch/artificial-intelligence/README.md)
-- Demo code: [chatbot versions 1–4](lecture-0-scratch/artificial-intelligence/code/)
-  - `chat_v1_hardcoded.py` — one fixed question
-  - `chat_v2_user_prompt.py` — the human types the question
-  - `chat_v3_system_prompt.py` — standing instructions ("limit your answer to one sentence")
-  - `chat_v4_cat_personality.py` — "pretend you're a cat"
+Chapter notes:
+
+- [Artificial Intelligence (2:24)](lecture-0-scratch/artificial-intelligence/README.md) — AI framing, live chatbot demo, vocabulary, CS50.ai
+  - Demo code: [chat_v1 … chat_v4](lecture-0-scratch/artificial-intelligence/code/)
+- [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
+
+### Lecture 0 chapter map
+
+Timestamps from the video's chapter metadata:
+
+| Chapter | Start |
+|---|---|
+| Introduction | 0:00 |
+| This is CS50 | 2:03 |
+| Artificial Intelligence | 2:24 |
+| Computer Science | 14:12 |
+| Unary | 15:36 |
+| Binary | 16:06 |
+| ASCII | 29:46 |
+| Unicode | 40:52 |
+| Color | 44:57 |
+| Representation | 50:17 |
+| Algorithms | 55:23 |
+| Pseudocode | 1:04:45 |
+| Scratch | 1:14:09 |
+| Hello, World | 1:18:15 |
+| Hello, You | 1:21:21 |
+| Meow | 1:30:20 |
+| Abstractions | 1:33:51 |
+| Conditionals | 1:37:55 |
+| Oscartime | 1:40:05 |
+| Ivy's Hardest Game | 1:51:59 |
 
 ## Run the chatbot demo
 
@@ -28,11 +54,13 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
 ├── README.md
 ├── requirements.txt
 └── lecture-0-scratch/
-    └── artificial-intelligence/
-        ├── README.md
-        └── code/
-            ├── chat_v1_hardcoded.py
-            ├── chat_v2_user_prompt.py
-            ├── chat_v3_system_prompt.py
-            └── chat_v4_cat_personality.py
+    ├── artificial-intelligence/
+    │   ├── README.md
+    │   └── code/
+    │       ├── chat_v1_hardcoded.py
+    │       ├── chat_v2_user_prompt.py
+    │       ├── chat_v3_system_prompt.py
+    │       └── chat_v4_cat_personality.py
+    └── computer-science/
+        └── README.md
 ```
