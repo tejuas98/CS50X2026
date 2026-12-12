@@ -67,6 +67,10 @@ Now a number is the **sum of the values of the fingers that are up**:
 
 The order of the fingers does not matter. What matters is **which fingers are up**. The pattern of up/down is the number.
 
+![Five fingers labeled 1, 2, 4, 8, 16; the thumb, middle, and ring are up, making 13](visuals/finger_binary.svg)
+
+*The thumb, middle, and ring are up: 1 + 4 + 8 = 13. In binary that is `01101`.*
+
 ---
 
 ## 2. The same idea with light bulbs
@@ -183,6 +187,10 @@ This is the recurring pattern: **each new bit doubles the range**.
 - 5 bits: 0–31
 - 8 bits: 0–255
 
+![A four-bit counter counting from 0 to 15, then overflowing back to 0](visuals/binary_counter.gif)
+
+*Four bits can count from 0 to 15. Add one more and the counter overflows back to 0.*
+
 ---
 
 ## 5. A byte is eight bits
@@ -208,6 +216,10 @@ Examples:
 | `11111111` | 128+64+32+16+8+4+2+1 | 255 |
 
 There are **2⁸ = 256** patterns in a byte, so a byte can hold **0 through 255**.
+
+![Eight bit boxes with place values 128 to 1, showing 11111111 = 255 and 00000101 = 5](visuals/byte.svg)
+
+*The same eight positions, read two ways: all ones is 255; `00000101` is 5.*
 
 Be careful with the two numbers:
 
