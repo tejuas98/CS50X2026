@@ -5,13 +5,13 @@
 
 ## Where this chapter sits
 
-The **Artificial Intelligence** chapter of Lecture 0 runs from **2:24 to about 14:20**. It has three parts:
+The **Artificial Intelligence** chapter of Lecture 0 runs from **2:24 to 14:12**. It has three parts:
 
 1. **Framing** — why AI is "the elephant in the room," how it changes programming, and why fundamentals still matter.
 2. **A live demo** — building a working chatbot in ~10 lines of Python on top of OpenAI's API.
 3. **The virtual rubber duck** — CS50.ai as an AI tutor, plus the course's AI policy.
 
-After ~14:20 the lecture moves on to representing information with zeros and ones (binary, ASCII, colors, images, video, audio), algorithms, and Scratch — those belong to other chapters.
+After 14:12 the next chapter, **Computer Science**, begins — it sets up representing information with zeros and ones (binary, ASCII, colors, images, video, audio), followed by algorithms and Scratch.
 
 ### Chapter timeline (approximate)
 
@@ -27,7 +27,7 @@ After ~14:20 the lecture moves on to representing information with zeros and one
 | 11:43 | "Pretend you're a cat" → answer ends in "meow" |
 | 12:30 | Rubber-duck debugging discussion |
 | 13:13 | CS50.ai virtual duck + course AI policy |
-| 14:12 | Transition back to zeros and ones |
+| 14:12 | Chapter ends — the "Computer Science" chapter begins |
 
 ---
 
@@ -40,7 +40,7 @@ After ~14:20 the lecture moves on to representing information with zeros and one
   - increasingly, **tell it what features to add** to your software.
 - Why this matters: humans have always been the **bottleneck** — there are only so many hours in a day and so many people on a team, but always more bugs to fix and features to build.
 - But **fundamentals still matter**. CS50 "has never been about teaching you how to program" — that's a side effect. The goal is to teach you **how to think**: take input, produce correct output, and master tools. You'll learn Scratch, C, Python, SQL, HTML/CSS/JS — and, more importantly, how to teach yourself new things.
-- You stay **"in the driver's seat"** — the pilot, the conductor.
+- You stay **"in the driver's seat"** — the driver, the pilot, an **empowered creator**. AI should not remove the need to learn fundamentals; knowing them lets you use AI to create new opportunities for yourself and those you serve.
 
 Analogies used in the lecture:
 
@@ -55,7 +55,7 @@ Analogies used in the lecture:
 
 ### Setup
 
-- **VS Code** — a text editor used in industry to write code. Like Notepad/TextEdit, but for code (no bold/underline).
+- **VS Code** — an **IDE** (integrated development environment): a text editor used in industry to write and run code. Like Notepad/TextEdit, but for code (no bold/underline).
 - **Terminal** — the window at the bottom of VS Code where you type commands, e.g. `python chat.py`.
 - **Python** — the language used for the demo; files end in `.py`.
 
@@ -157,6 +157,8 @@ system_prompt = "pretend you're a cat"
 
 Ask "what is CS50?" again, and the answer is the normal description ending in **"meow."** — the model follows behavioral instructions.
 
+> The official lecture notes combine the two demos into a single system prompt — `"Limit your answer to one sentence. Pretend you're a cat."` — while the lecture demonstrated them one at a time.
+
 ### Why this demo matters
 
 - In **~10 lines of code**, you get a working chatbot — not all of which you understand yet, and that's the point of the course.
@@ -169,7 +171,8 @@ Ask "what is CS50?" again, and the answer is the normal description ending in **
 
 | Term | Meaning |
 |---|---|
-| **VS Code** | Text editor for writing code (industry-standard, largely free/open source). |
+| **VS Code** | An **IDE** (integrated development environment) for writing and running code — industry-standard, largely free/open source. |
+| **IDE** | Integrated development environment: an editor plus tools to run and debug code. |
 | **Terminal** | Window where you type commands like `python chat.py`. |
 | **Python / `.py`** | The programming language and its file extension. |
 | **API** (application programming interface) | Features/functionality a company exposes so your own code can use them. |
@@ -185,6 +188,7 @@ Ask "what is CS50?" again, and the answer is the normal description ending in **
 | **Hardcoded** | Fixed in the source code; not dynamic. |
 | **Return value** | A value the code receives back from a function (the human may never see it). |
 | **Side effect** | Something visible/audible that happens as a result (e.g., a speech bubble). |
+| **CS50 Duck** | CS50's own AI tutor at cs50.ai — the only AI tool permitted in the course. |
 
 ---
 
@@ -202,8 +206,8 @@ A real programming tradition: keep a rubber duck (or any inanimate object) on yo
 
 ### Course policy on AI
 
-- Using AI-based software **other than CS50's own** (ChatGPT, Claude, Gemini, etc.) is **not allowed**.
-- CS50's own AI tools are **allowed and encouraged** — alongside humans: the instructor, TAs, and classmates.
+- CS50's **Academic Honesty Policy** prohibits the use of **any AI tool besides the CS50 Duck** — that means ChatGPT, Claude, Gemini, and similar tools are **not allowed**.
+- The **CS50 Duck** is allowed and encouraged — alongside humans: the instructor, TAs, and classmates.
 
 ---
 
@@ -225,6 +229,8 @@ export OPENAI_API_KEY="sk-..."            # your OpenAI API key
 python code/chat_v1_hardcoded.py
 ```
 
+> **Important (from CS50):** the `chat.py` demo was "only done for illustrative purposes." CS50 intentionally excludes it from the course's source code because it "requires substantial environment configuration," and the course page says: "You should not attempt to run this code yourself!" The versions in this repo are a reconstruction for study; running them is optional and requires your own OpenAI API key and environment setup.
+
 > Note: the code calls OpenAI's API, which requires an API key and a funded account. The demo from the lecture used `gpt-5`; you can change the `model` string to any model available to you.
 
 ## Files
@@ -235,3 +241,7 @@ python code/chat_v1_hardcoded.py
 | [`code/chat_v2_user_prompt.py`](code/chat_v2_user_prompt.py) | The human types the question |
 | [`code/chat_v3_system_prompt.py`](code/chat_v3_system_prompt.py) | Adds a system prompt |
 | [`code/chat_v4_cat_personality.py`](code/chat_v4_cat_personality.py) | "Pretend you're a cat" |
+
+---
+
+*Cross-checked against CS50's official Lecture 0 notes: <https://cs50.harvard.edu/x/notes/0/>.*

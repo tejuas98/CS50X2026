@@ -41,6 +41,8 @@ Timestamps from the video's chapter metadata:
 
 ## Run the chatbot demo
 
+> CS50 describes the lecture's `chat.py` as illustrative only and says not to attempt to run it; the versions here are a study reconstruction. See the [AI chapter notes](lecture-0-scratch/artificial-intelligence/README.md#6-run-the-code-yourself).
+
 ```bash
 pip install -r requirements.txt
 export OPENAI_API_KEY="sk-..."   # your OpenAI API key
@@ -64,3 +66,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     └── computer-science/
         └── README.md
 ```
+
+## Sources
+
+- [CS50x 2026 Lecture 0 video](https://youtu.be/UuIEbpQms8o)
+- [Official Lecture 0 notes](https://cs50.harvard.edu/x/notes/0/)
+- [Week 0 course page](https://cs50.harvard.edu/x/2026/weeks/0/)

@@ -124,6 +124,8 @@ Standards are agreements — and computer science is full of them.
 
 ## What's next
 
+> CS50's official notes group this chapter together with Unary and Binary under the heading **"Computer Science and Problem Solving."** The video splits that material into separate chapters; this page follows the video's chapter boundaries.
+
 - **Unary** (15:36) — counting with one symbol, base 1.
 - **Binary** (16:06) — counting with zeros and ones, base 2, bits, bytes.
 - Then ASCII, Unicode, Color, Representation, Algorithms, Pseudocode, and Scratch.
