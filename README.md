@@ -72,7 +72,7 @@ Every section of CS50's official Lecture 0 notes is represented in the repo:
 | RGB | [Color](lecture-0-scratch/color/README.md) + [Representation](lecture-0-scratch/representation/README.md) |
 | Algorithms | [Algorithms](lecture-0-scratch/algorithms/README.md) |
 | Pseudocode | [Pseudocode](lecture-0-scratch/pseudocode/README.md) |
-| What's Ahead | [Pseudocode §4](lecture-0-scratch/pseudocode/README.md#4-from-pseudocode-to-machine-code) |
+| What's Ahead | [Pseudocode §3](lecture-0-scratch/pseudocode/README.md#3-from-zeros-and-ones-to-hello-world) |
 | Scratch | [Scratch](lecture-0-scratch/scratch/README.md) |
 | Hello World | [Hello, World](lecture-0-scratch/scratch/hello-world/README.md) |
 | Hello, You | [Hello, You](lecture-0-scratch/scratch/hello-you/README.md) |
