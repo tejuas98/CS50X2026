@@ -2,7 +2,7 @@
 
 > Part of **CS50x 2026** · Lecture 0: Scratch
 > Video: <https://youtu.be/UuIEbpQms8o> · Chapter: **1:14:09 – 1:18:15**
-> Previous: [Pseudocode](../pseudocode/README.md) · Next: [Hello, World](../scratch-hello-world/README.md)
+> Previous: [Pseudocode](../pseudocode/README.md) · Next: [Hello, World](hello-world/README.md)
 
 ## Overview
 
@@ -149,7 +149,7 @@ The shape of a block matters too:
 
 ## What's next
 
-- **[Hello, World](../scratch-hello-world/README.md)** (1:18:15) — the green flag, the `say` block, arguments, and side effects.
+- **[Hello, World](hello-world/README.md)** (1:18:15) — the green flag, the `say` block, arguments, and side effects.
 - Then Hello You, Meow, Abstractions, Conditionals, Oscartime, and Ivy's Hardest Game.
 
 ---

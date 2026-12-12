@@ -8,6 +8,8 @@ Notes, summaries, and demo code from **CS50x 2026** (Harvard University's introd
 
 Chapter notes:
 
+> All substantive chapters are covered below. The first two chapter markers — **Introduction** (0:00) and **This is CS50** (2:03) — are the opening and course-introduction segments; technical notes begin with **Artificial Intelligence** at 2:24.
+
 - [Artificial Intelligence (2:24)](lecture-0-scratch/artificial-intelligence/README.md) — AI framing, live chatbot demo, vocabulary, CS50.ai
   - Demo code: [chat_v1 … chat_v4](lecture-0-scratch/artificial-intelligence/code/)
 - [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
