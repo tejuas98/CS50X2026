@@ -2,7 +2,7 @@
 
 > Part of **CS50x 2026** · Lecture 0: Scratch
 > Video: <https://youtu.be/UuIEbpQms8o> · Chapter: **14:12 – 15:36**
-> Previous: [Artificial Intelligence](../artificial-intelligence/README.md) · Next: Unary (15:36)
+> Previous: [Artificial Intelligence](../artificial-intelligence/README.md) · Next: [Unary](../unary/README.md) (15:36)
 
 ## Overview
 
@@ -38,6 +38,8 @@ Important distinction: **computer science ≠ programming**. Programming is some
 ---
 
 ## 2. The problem-solving model
+
+As the official notes put it: computer programming is about taking some **input** and creating some **output** — thus solving a problem. What happens in between is the **black box**, and that is the focus of this course.
 
 A problem can be distilled into a simple picture:
 
@@ -126,7 +128,7 @@ Standards are agreements — and computer science is full of them.
 
 > CS50's official notes group this chapter together with Unary and Binary under the heading **"Computer Science and Problem Solving."** The video splits that material into separate chapters; this page follows the video's chapter boundaries.
 
-- **Unary** (15:36) — counting with one symbol, base 1.
+- **[Unary](../unary/README.md)** (15:36) — counting with one symbol, base 1; the lecture's attendance/fingers example.
 - **Binary** (16:06) — counting with zeros and ones, base 2, bits, bytes.
 - Then ASCII, Unicode, Color, Representation, Algorithms, Pseudocode, and Scratch.
 

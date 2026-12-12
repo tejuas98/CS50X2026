@@ -11,6 +11,7 @@ Chapter notes:
 - [Artificial Intelligence (2:24)](lecture-0-scratch/artificial-intelligence/README.md) — AI framing, live chatbot demo, vocabulary, CS50.ai
   - Demo code: [chat_v1 … chat_v4](lecture-0-scratch/artificial-intelligence/code/)
 - [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
+- [Unary (15:36)](lecture-0-scratch/unary/README.md) — base-1 counting, fingers, why it's limiting
 
 ### Lecture 0 chapter map
 
@@ -63,7 +64,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │       ├── chat_v2_user_prompt.py
     │       ├── chat_v3_system_prompt.py
     │       └── chat_v4_cat_personality.py
-    └── computer-science/
+    ├── computer-science/
+    │   └── README.md
+    └── unary/
         └── README.md
 ```
 
