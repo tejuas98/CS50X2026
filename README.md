@@ -26,6 +26,7 @@ Chapter notes:
 - [Abstractions (1:33:51)](lecture-0-scratch/scratch/abstractions/README.md) — custom blocks, parameters, interface vs implementation
 - [Conditionals (1:37:55)](lecture-0-scratch/scratch/conditionals/README.md) — `forever`, `if`, boolean expressions, petting the cat
 - [Oscartime (1:40:05)](lecture-0-scratch/scratch/oscartime/README.md) — costumes, falling trash, collision, custom blocks, score variable
+- [Ivy's Hardest Game (1:51:59)](lecture-0-scratch/scratch/ivys-hardest-game/README.md) — keyboard movement, wall collision, Yale, MIT, homing enemies
 
 ### Lecture 0 chapter map
 
@@ -120,10 +121,14 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
         │   ├── README.md
         │   └── code/
         │       └── pet_cat.txt
-        └── oscartime/
+        ├── oscartime/
+        │   ├── README.md
+        │   └── code/
+        │       └── oscartime_scripts.txt
+        └── ivys-hardest-game/
             ├── README.md
             └── code/
-                └── oscartime_scripts.txt
+                └── ivys_scripts.txt
 ```
 
 ## Sources

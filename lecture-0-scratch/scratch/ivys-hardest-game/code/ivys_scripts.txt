@@ -1,0 +1,56 @@
+Ivy's Hardest Game — CS50x 2026 Lecture 0 (Scratch)
+
+Full game: https://scratch.mit.edu/projects/565742837
+
+Harvard (player) — main script:
+
+when green flag clicked
+go to x: (0) y: (0)
+forever
+    listen for keyboard
+    feel for walls
+
+Define listen for keyboard:
+
+define listen for keyboard
+if <key [up arrow v] pressed?> then
+    change y by (1)
+if <key [down arrow v] pressed?> then
+    change y by (-1)
+if <key [right arrow v] pressed?> then
+    change x by (1)
+if <key [left arrow v] pressed?> then
+    change x by (-1)
+
+Define feel for walls:
+
+define feel for walls
+if <touching [left wall v]?> then
+    change x by (1)
+if <touching [right wall v]?> then
+    change x by (-1)
+
+Yale (bouncing enemy):
+
+when green flag clicked
+go to x: (0) y: (0)
+point in direction (90)
+forever
+    if <<touching [left wall v]?> or <touching [right wall v]?>> then
+        turn right (180) degrees
+    move (1) steps
+
+MIT (homing enemy):
+
+when green flag clicked
+go to (random position v)
+forever
+    point towards [Harvard v]
+    move (1) steps
+
+Notes:
+- The arrow-key checks run every frame via the forever loop (polling).
+- The one-pixel push-back keeps the player from passing through walls.
+- Yale reverses direction when it touches either wall.
+- MIT follows Harvard; too large a move value causes overshoot/twitching.
+- The full game adds more enemies, levels, and an exit.
