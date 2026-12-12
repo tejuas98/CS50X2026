@@ -1,0 +1,30 @@
+Conditionals — CS50x 2026 Lecture 0 (Scratch)
+
+Version 1: pet the cat (correct)
+
+when green flag clicked
+forever
+    if <touching [mouse-pointer v]?> then
+        play sound [Meow v] until done
+
+Version 2: missing forever (bug)
+
+when green flag clicked
+if <touching [mouse-pointer v]?> then
+    play sound [Meow v] until done
+
+Why the bug happens:
+- The script runs once when the green flag is clicked.
+- At that instant the mouse is usually not touching the cat.
+- The condition is never checked again, so moving the mouse later does nothing.
+
+Version 3: video motion trigger (from the official notes)
+
+when video motion > (10)
+    play sound [Meow v] until done
+
+Notes:
+- "if" and "forever" are Control blocks.
+- "touching (mouse-pointer)?" is a Sensing boolean expression.
+- "play sound" is a Sound block.
+- Video sensing requires a camera and the video sensing extension.

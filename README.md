@@ -24,6 +24,7 @@ Chapter notes:
 - [Hello, You (1:21:21)](lecture-0-scratch/scratch/hello-you/README.md) — `ask`/`answer`, variables, `join`, return values, text-to-speech
 - [Meow (1:30:20)](lecture-0-scratch/scratch/meow/README.md) — sounds, loops, refactoring, why copy-paste is bad design
 - [Abstractions (1:33:51)](lecture-0-scratch/scratch/abstractions/README.md) — custom blocks, parameters, interface vs implementation
+- [Conditionals (1:37:55)](lecture-0-scratch/scratch/conditionals/README.md) — `forever`, `if`, boolean expressions, petting the cat
 
 ### Lecture 0 chapter map
 
@@ -110,10 +111,14 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
         │   ├── README.md
         │   └── code/
         │       └── meow_loop.txt
-        └── abstractions/
+        ├── abstractions/
+        │   ├── README.md
+        │   └── code/
+        │       └── meow_custom_block.txt
+        └── conditionals/
             ├── README.md
             └── code/
-                └── meow_custom_block.txt
+                └── pet_cat.txt
 ```
 
 ## Sources
