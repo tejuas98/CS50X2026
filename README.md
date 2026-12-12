@@ -15,6 +15,7 @@ Chapter notes:
 - [Binary (16:06)](lecture-0-scratch/binary/README.md) — bits, bytes, transistors, counting to 255
 - [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW"
 - [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
+- [Color (44:57)](lecture-0-scratch/color/README.md) — RGB, pixels, 24-bit color, hex, why images are big
 
 ### Lecture 0 chapter map
 
@@ -75,7 +76,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── README.md
     ├── ascii/
     │   └── README.md
-    └── unicode/
+    ├── unicode/
+    │   └── README.md
+    └── color/
         └── README.md
 ```
 
