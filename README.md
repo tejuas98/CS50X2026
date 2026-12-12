@@ -16,6 +16,7 @@ Chapter notes:
 - [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW"
 - [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
 - [Color (44:57)](lecture-0-scratch/color/README.md) — RGB, pixels, 24-bit color, hex, why images are big
+- [Representation (50:17)](lecture-0-scratch/representation/README.md) — video as frames, music as numbers, file formats, context
 
 ### Lecture 0 chapter map
 
@@ -78,7 +79,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── README.md
     ├── unicode/
     │   └── README.md
-    └── color/
+    ├── color/
+    │   └── README.md
+    └── representation/
         └── README.md
 ```
 
