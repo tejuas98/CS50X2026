@@ -1,0 +1,23 @@
+Meow — CS50x 2026 Lecture 0 (Scratch)
+
+Version 1: copy and paste (correct, but badly designed)
+
+when green flag clicked
+play sound [Meow v] until done
+wait (1) seconds
+play sound [Meow v] until done
+wait (1) seconds
+play sound [Meow v] until done
+
+Version 2: repeat loop (better design)
+
+when green flag clicked
+repeat (3)
+    play sound [Meow v] until done
+    wait (1) seconds
+
+Notes:
+- "repeat (3)" is in Control (orange); "play sound" is in Sound (pink).
+- The loop body is indented here for readability; in Scratch it is visually enclosed.
+- Change the count or the wait in one place instead of many.
+- Next step: define a custom "meow" block (see ../abstractions).
