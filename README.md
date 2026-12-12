@@ -25,6 +25,7 @@ Chapter notes:
 - [Meow (1:30:20)](lecture-0-scratch/scratch/meow/README.md) — sounds, loops, refactoring, why copy-paste is bad design
 - [Abstractions (1:33:51)](lecture-0-scratch/scratch/abstractions/README.md) — custom blocks, parameters, interface vs implementation
 - [Conditionals (1:37:55)](lecture-0-scratch/scratch/conditionals/README.md) — `forever`, `if`, boolean expressions, petting the cat
+- [Oscartime (1:40:05)](lecture-0-scratch/scratch/oscartime/README.md) — costumes, falling trash, collision, custom blocks, score variable
 
 ### Lecture 0 chapter map
 
@@ -115,10 +116,14 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
         │   ├── README.md
         │   └── code/
         │       └── meow_custom_block.txt
-        └── conditionals/
+        ├── conditionals/
+        │   ├── README.md
+        │   └── code/
+        │       └── pet_cat.txt
+        └── oscartime/
             ├── README.md
             └── code/
-                └── pet_cat.txt
+                └── oscartime_scripts.txt
 ```
 
 ## Sources

@@ -1,0 +1,52 @@
+Oscartime — CS50x 2026 Lecture 0 (Scratch)
+
+Full game: https://scratch.mit.edu/projects/277537196
+
+Oscar (trash can) — animate the lid:
+
+when green flag clicked
+switch costume to [oscar1 v]
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [oscar2 v]
+    else
+        switch costume to [oscar1 v]
+
+Trash — fall from the sky and be draggable:
+
+when green flag clicked
+set drag mode [draggable v]
+go to x: (pick random (0) to (240)) y: (180)
+forever
+    change y by (-1)
+
+Trash — collision and respawn:
+
+when green flag clicked
+forever
+    if <touching [Oscar v]?> then
+        go to x: (pick random (0) to (240)) y: (180)
+
+Custom block to remove duplication:
+
+define go to top
+    go to x: (pick random (0) to (240)) y: (180)
+
+Score variable:
+
+when green flag clicked
+set [score v] to (0)
+
+when green flag clicked
+forever
+    if <touching [Oscar v]?> then
+        change [score v] by (1)
+        go to top
+
+Notes:
+- Version 0: backdrop + sprites, no code.
+- Version 1: costume animation for Oscar.
+- Version 2: falling trash + collision respawn.
+- Version 3: custom "go to top" block.
+- Version 4: score variable.
+- Other falling objects are additional sprites, timed to the song.
