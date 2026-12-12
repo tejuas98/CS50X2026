@@ -14,7 +14,7 @@ Chapter notes:
   - Demo code: [chat_v1 … chat_v4](lecture-0-scratch/artificial-intelligence/code/)
 - [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
 - [Unary (15:36)](lecture-0-scratch/unary/README.md) — base-1 counting, fingers, why it's limiting
-- [Binary (16:06)](lecture-0-scratch/binary/README.md) — bits, bytes, transistors, counting to 255
+- [Binary (16:06)](lecture-0-scratch/binary/README.md) — slow walkthrough: fingers, light bulbs, bits, bytes, overflow
 - [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW", [full 128-code table](lecture-0-scratch/ascii/ascii-table.md)
 - [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
 - [Color (44:57)](lecture-0-scratch/color/README.md) — RGB, pixels, 24-bit color, hex, why images are big
