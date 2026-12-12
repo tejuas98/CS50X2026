@@ -124,7 +124,7 @@ A **compiler** is a program that translates one language into another. It conver
 
 ### 4.3 Python and layers of abstraction
 
-C is fundamental, but it becomes verbose. Python lets you write:
+C is fundamental, but it becomes verbose. Learning C will also prepare you for Python and other languages. Python lets you write:
 
 ```python
 print("hello, world")

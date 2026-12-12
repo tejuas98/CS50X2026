@@ -29,6 +29,7 @@ The key idea: a character's **code point** is standardized, but how it is **draw
 - Uses more bits per character than ASCII: **16, 24, or even 32 bits** in the lecture's framing.
 - With 32 bits there are up to **~4 billion** possible patterns — far more room than ASCII's 128.
 - It is a **superset of ASCII**: the first 128 code points match ASCII, so old English text still works.
+- The standard is actively maintained; **new characters and emoji are added over time**.
 
 Unicode assigns each character a number called a **code point** (written like `U+1F602`). The actual bytes used to store that code point depend on the **encoding** (e.g., UTF-8, UTF-16).
 
@@ -81,6 +82,8 @@ This is a nice reminder that encodings are layered: a code point, a byte encodin
 2. **Unicode** extends the character set to millions of possible characters (and emoji).
 3. Unicode standardizes the **character**, not the **artwork** — platforms render emoji differently.
 4. Text files are still just bytes; the encoding tells software how to interpret them.
+
+Learn more: [Unicode](https://en.wikipedia.org/wiki/Unicode) · [Emoji](https://en.wikipedia.org/wiki/Emoji).
 
 ## What's next
 

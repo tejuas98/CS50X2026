@@ -26,13 +26,15 @@ Each of the three values is stored in **one byte**, so it ranges from **0 to 255
 | `255, 0, 0` | Pure red |
 | `0, 255, 0` | Pure green |
 | `0, 0, 255` | Pure blue |
-| `72, 73, 33` | A dark shade of yellow (brightened for the stage) |
+| `72, 73, 33` | A light shade of yellow |
 
 ### Same bytes, different meaning
 
-The values **72, 73, 33** are the same bytes that spelled **`HI!`** in ASCII. In an image program, they are read as red=72, green=73, blue=33 — producing a dark shade of yellow. Same bits, different interpretation.
+The values **72, 73, 33** are the same bytes that spelled **`HI!`** in ASCII. In an image program, they are read as red=72, green=73, blue=33 — producing a **light shade of yellow**. Same bits, different interpretation.
 
 This is the same lesson as ASCII: **the bits have no meaning until software decides how to interpret them.** A text editor sees letters; Photoshop sees a color.
+
+The official notes add that the same zeros and ones can represent **images, video, and music**. Color is the still-image layer; [Representation](../representation/README.md) covers video as a sequence of images and music as numbers.
 
 ---
 

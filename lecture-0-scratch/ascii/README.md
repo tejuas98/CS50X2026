@@ -65,6 +65,8 @@ If you received those three bytes in a text message, your phone would render **H
 - A byte has **8 bits**, so there are **256 possible bit patterns** — but standard ASCII uses only the lower half (0–127). The upper half (128–255) was left for extended/vendor-specific characters.
 - Codes 0–31 are control characters (newline, tab, etc.); 32–126 are printable; 127 is DEL.
 
+The complete 128-entry table is in **[ascii-table.md](ascii-table.md)**. You can also read more about ASCII on [Wikipedia](https://en.wikipedia.org/wiki/ASCII).
+
 **The limitation:** 128 standard codes are enough for English letters, digits, and common punctuation — but not for accented characters, other writing systems, or emoji. That's why **Unicode** exists.
 
 ---

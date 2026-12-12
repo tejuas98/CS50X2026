@@ -33,7 +33,7 @@ After 14:12 the next chapter, **Computer Science**, begins — it sets up repres
 
 ## 1. Framing: AI is the elephant in the room
 
-- AI has been changing programming for years and will keep doing so — and that is **exciting, not threatening**.
+- AI is providing **new advancements and excitement** across computer science and the wider world — and it will keep changing programming.
 - What AI lets you do:
   - ask the computer to help **solve a problem**;
   - **find bugs** and mistakes in your code;
@@ -206,7 +206,7 @@ A real programming tradition: keep a rubber duck (or any inanimate object) on yo
 
 ### Course policy on AI
 
-- CS50's **Academic Honesty Policy** prohibits the use of **any AI tool besides the CS50 Duck** — that means ChatGPT, Claude, Gemini, and similar tools are **not allowed**.
+- CS50's [**Academic Honesty Policy**](https://cs50.harvard.edu/x/syllabus/#academic-honesty) prohibits the use of **any AI tool besides the CS50 Duck** — that means ChatGPT, Claude, Gemini, and similar tools are **not allowed**.
 - The **CS50 Duck** is allowed and encouraged — alongside humans: the instructor, TAs, and classmates.
 
 ---

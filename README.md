@@ -15,7 +15,7 @@ Chapter notes:
 - [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
 - [Unary (15:36)](lecture-0-scratch/unary/README.md) — base-1 counting, fingers, why it's limiting
 - [Binary (16:06)](lecture-0-scratch/binary/README.md) — bits, bytes, transistors, counting to 255
-- [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW"
+- [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW", [full 128-code table](lecture-0-scratch/ascii/ascii-table.md)
 - [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
 - [Color (44:57)](lecture-0-scratch/color/README.md) — RGB, pixels, 24-bit color, hex, why images are big
 - [Representation (50:17)](lecture-0-scratch/representation/README.md) — video as frames, music as numbers, file formats, context
@@ -29,6 +29,7 @@ Chapter notes:
 - [Conditionals (1:37:55)](lecture-0-scratch/scratch/conditionals/README.md) — `forever`, `if`, boolean expressions, petting the cat
 - [Oscartime (1:40:05)](lecture-0-scratch/scratch/oscartime/README.md) — costumes, falling trash, collision, custom blocks, score variable
 - [Ivy's Hardest Game (1:51:59)](lecture-0-scratch/scratch/ivys-hardest-game/README.md) — keyboard movement, wall collision, Yale, MIT, homing enemies
+- [Summing Up (recap)](lecture-0-scratch/summary/README.md) — the official end-of-lecture recap, chapter index, and key terms
 
 ### Lecture 0 chapter map
 
@@ -57,6 +58,30 @@ Timestamps from the video's chapter metadata:
 | Oscartime | 1:40:05 |
 | Ivy's Hardest Game | 1:51:59 |
 
+## Official notes coverage
+
+Every section of CS50's official Lecture 0 notes is represented in the repo:
+
+| Official notes section | Covered in |
+|---|---|
+| Welcome! | [Artificial Intelligence §1](lecture-0-scratch/artificial-intelligence/README.md#1-framing-ai-is-the-elephant-in-the-room) |
+| Visual Studio Code and chat.py | [Artificial Intelligence §2](lecture-0-scratch/artificial-intelligence/README.md#2-the-live-demo-building-your-own-chatbot) + [code](lecture-0-scratch/artificial-intelligence/code/) |
+| Computer Science and Problem Solving | [Computer Science](lecture-0-scratch/computer-science/README.md), [Unary](lecture-0-scratch/unary/README.md), [Binary](lecture-0-scratch/binary/README.md) |
+| ASCII | [ASCII](lecture-0-scratch/ascii/README.md) + [full 128-code table](lecture-0-scratch/ascii/ascii-table.md) |
+| Unicode | [Unicode](lecture-0-scratch/unicode/README.md) |
+| RGB | [Color](lecture-0-scratch/color/README.md) + [Representation](lecture-0-scratch/representation/README.md) |
+| Algorithms | [Algorithms](lecture-0-scratch/algorithms/README.md) |
+| Pseudocode | [Pseudocode](lecture-0-scratch/pseudocode/README.md) |
+| What's Ahead | [Pseudocode §4](lecture-0-scratch/pseudocode/README.md#4-from-pseudocode-to-machine-code) |
+| Scratch | [Scratch](lecture-0-scratch/scratch/README.md) |
+| Hello World | [Hello, World](lecture-0-scratch/scratch/hello-world/README.md) |
+| Hello, You | [Hello, You](lecture-0-scratch/scratch/hello-you/README.md) |
+| Meow, Loops, and Abstraction | [Meow](lecture-0-scratch/scratch/meow/README.md) + [Abstractions](lecture-0-scratch/scratch/abstractions/README.md) |
+| Conditionals | [Conditionals](lecture-0-scratch/scratch/conditionals/README.md) |
+| Oscartime | [Oscartime](lecture-0-scratch/scratch/oscartime/README.md) |
+| Ivy's Hardest Game | [Ivy's Hardest Game](lecture-0-scratch/scratch/ivys-hardest-game/README.md) |
+| Summing Up | [Summing Up](lecture-0-scratch/summary/README.md) |
+
 ## Run the chatbot demo
 
 > CS50 describes the lecture's `chat.py` as illustrative only and says not to attempt to run it; the versions here are a study reconstruction. See the [AI chapter notes](lecture-0-scratch/artificial-intelligence/README.md#6-run-the-code-yourself).
@@ -74,63 +99,18 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
 ├── README.md
 ├── requirements.txt
 └── lecture-0-scratch/
-    ├── artificial-intelligence/
-    │   ├── README.md
-    │   └── code/
-    │       ├── chat_v1_hardcoded.py
-    │       ├── chat_v2_user_prompt.py
-    │       ├── chat_v3_system_prompt.py
-    │       └── chat_v4_cat_personality.py
+    ├── artificial-intelligence/   # notes + code/
     ├── computer-science/
-    │   └── README.md
     ├── unary/
-    │   └── README.md
     ├── binary/
-    │   └── README.md
-    ├── ascii/
-    │   └── README.md
+    ├── ascii/                     # notes + full 128-code table
     ├── unicode/
-    │   └── README.md
     ├── color/
-    │   └── README.md
     ├── representation/
-    │   └── README.md
     ├── algorithms/
-    │   └── README.md
-    ├── pseudocode/
-    │   ├── README.md
-    │   └── code/
-    │       └── phonebook_pseudocode.txt
-    └── scratch/
-        ├── README.md
-        ├── hello-world/
-        │   ├── README.md
-        │   └── code/
-        │       └── hello_world.txt
-        ├── hello-you/
-        │   ├── README.md
-        │   └── code/
-        │       └── hello_you.txt
-        ├── meow/
-        │   ├── README.md
-        │   └── code/
-        │       └── meow_loop.txt
-        ├── abstractions/
-        │   ├── README.md
-        │   └── code/
-        │       └── meow_custom_block.txt
-        ├── conditionals/
-        │   ├── README.md
-        │   └── code/
-        │       └── pet_cat.txt
-        ├── oscartime/
-        │   ├── README.md
-        │   └── code/
-        │       └── oscartime_scripts.txt
-        └── ivys-hardest-game/
-            ├── README.md
-            └── code/
-                └── ivys_scripts.txt
+    ├── pseudocode/                # notes + code/
+    ├── scratch/                   # hub + 7 subchapters, each with code/
+    └── summary/
 ```
 
 ## Sources
