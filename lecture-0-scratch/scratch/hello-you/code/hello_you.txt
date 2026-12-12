@@ -1,0 +1,34 @@
+Hello, You — CS50x 2026 Lecture 0 (Scratch)
+
+Version 1: ask and say the answer
+
+when green flag clicked
+ask [What's your name?] and wait
+say (answer)
+
+Version 2: fix the timing bug with a wait
+
+when green flag clicked
+ask [What's your name?] and wait
+say [hello,]
+wait (1) seconds
+say (answer)
+
+Version 3: join the greeting and the answer in one message
+
+when green flag clicked
+ask [What's your name?] and wait
+say (join [hello, ] (answer))
+
+Version 4: speak it with the Text to Speech extension
+
+when green flag clicked
+ask [What's your name?] and wait
+set voice to [kitten v]
+speak (join [hello, ] (answer))
+
+Notes:
+- "ask ... and wait" stores the response in the built-in variable "answer".
+- "answer" is a return value; "say"/"speak" produce side effects.
+- "join" takes two arguments and concatenates them. Include a space after the comma.
+- The Text to Speech extension is optional.

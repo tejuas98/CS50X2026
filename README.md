@@ -21,6 +21,7 @@ Chapter notes:
 - [Pseudocode (1:04:45)](lecture-0-scratch/pseudocode/README.md) — phone-book steps, functions, conditionals, booleans, loops, compilers
 - [Scratch (1:14:09)](lecture-0-scratch/scratch/README.md) — MIT's visual language, IDE, sprites, stage coordinates, block categories
 - [Hello, World (1:18:15)](lecture-0-scratch/scratch/hello-world/README.md) — green flag, `say`, arguments, side effects
+- [Hello, You (1:21:21)](lecture-0-scratch/scratch/hello-you/README.md) — `ask`/`answer`, variables, `join`, return values, text-to-speech
 
 ### Lecture 0 chapter map
 
@@ -95,10 +96,14 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │       └── phonebook_pseudocode.txt
     └── scratch/
         ├── README.md
-        └── hello-world/
+        ├── hello-world/
+        │   ├── README.md
+        │   └── code/
+        │       └── hello_world.txt
+        └── hello-you/
             ├── README.md
             └── code/
-                └── hello_world.txt
+                └── hello_you.txt
 ```
 
 ## Sources
