@@ -14,6 +14,7 @@ Chapter notes:
 - [Unary (15:36)](lecture-0-scratch/unary/README.md) — base-1 counting, fingers, why it's limiting
 - [Binary (16:06)](lecture-0-scratch/binary/README.md) — bits, bytes, transistors, counting to 255
 - [ASCII (29:46)](lecture-0-scratch/ascii/README.md) — mapping letters to numbers, `A` = 65, "HI!" and "BOW"
+- [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
 
 ### Lecture 0 chapter map
 
@@ -72,7 +73,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── README.md
     ├── binary/
     │   └── README.md
-    └── ascii/
+    ├── ascii/
+    │   └── README.md
+    └── unicode/
         └── README.md
 ```
 
