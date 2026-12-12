@@ -1,0 +1,27 @@
+Abstractions — CS50x 2026 Lecture 0 (Scratch)
+
+Version 1: define a meow block
+
+define meow
+play sound [Meow v] until done
+wait (1) seconds
+
+when green flag clicked
+repeat (3)
+    meow
+
+Version 2: add a parameter n
+
+define meow (n) times
+repeat (n)
+    play sound [Meow v] until done
+    wait (1) seconds
+
+when green flag clicked
+meow (3) times
+
+Notes:
+- Create the block under My Blocks -> Make a Block.
+- The definition is the implementation; the block in the palette is the interface.
+- The definition can be moved out of the way but is still used when called.
+- This is the same idea as functions in C/Python and APIs in general.
