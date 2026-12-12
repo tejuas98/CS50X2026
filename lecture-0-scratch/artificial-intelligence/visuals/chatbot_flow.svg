@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410" role="img">
+<defs>
+  <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/></marker>
+  <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ea580c"/></marker>
+  <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/></marker>
+</defs>
+<style>
+  .title { font: 700 24px Arial, Helvetica, sans-serif; fill: #0f172a; }
+  .subtitle { font: 400 14px Arial, Helvetica, sans-serif; fill: #64748b; }
+  .label { font: 600 13px Arial, Helvetica, sans-serif; fill: #334155; }
+  .body { font: 400 13px Arial, Helvetica, sans-serif; fill: #334155; }
+  .small { font: 400 11px Arial, Helvetica, sans-serif; fill: #64748b; }
+  .mono { font: 600 18px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #0f172a; }
+  .mono-small { font: 500 13px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #0f172a; }
+  .big { font: 700 34px Arial, Helvetica, sans-serif; fill: #0f172a; }
+  .huge { font: 700 52px Arial, Helvetica, sans-serif; fill: #0f172a; }
+</style>
+<rect width="800" height="410" rx="18" fill="#ffffff"/>
+<text x="40" y="44" class="title" text-anchor="start">A chatbot is a pipeline</text><text x="40" y="68" class="subtitle" text-anchor="start">Your prompt goes in. The model produces text. Your program prints it.</text><rect x="300" y="96" width="200" height="70" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="2" /><text x="400" y="120" class="label" text-anchor="middle">system prompt</text><text x="400" y="140" class="small" text-anchor="middle">“Answer in one sentence.”</text><text x="400" y="156" class="small" text-anchor="middle">“Pretend you&#x27;re a cat.”</text><rect x="40" y="210" width="190" height="82" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2" /><text x="135" y="234" class="label" text-anchor="middle">user prompt</text><text x="135" y="256" class="body" text-anchor="middle">“What is CS50?”</text><rect x="300" y="188" width="200" height="126" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" /><text x="400" y="216" class="label" text-anchor="middle">model</text><text x="400" y="244" class="mono" text-anchor="middle">gpt-5</text><text x="400" y="266" class="small" text-anchor="middle">statistical pattern machine</text><text x="400" y="286" class="small" text-anchor="middle">input → output</text><rect x="570" y="210" width="190" height="82" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2" /><text x="665" y="234" class="label" text-anchor="middle">response</text><text x="665" y="256" class="body" text-anchor="middle">“CS50 is Harvard&#x27;s</text><text x="665" y="274" class="body" text-anchor="middle">intro CS course.”</text><line x1="230" y1="251" x2="292" y2="251" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)"/><text x="261" y="240" class="small" text-anchor="middle">input</text><line x1="500" y1="251" x2="562" y2="251" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)"/><text x="531" y="240" class="small" text-anchor="middle">output</text><line x1="400" y1="166" x2="400" y2="180" stroke="#ea580c" stroke-width="3" marker-end="url(#arrow-orange)"/><text x="410" y="176" class="small" text-anchor="start">instructions</text><rect x="40" y="326" width="720" height="64" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" /><text x="52" y="344" class="mono-small" text-anchor="start">client = OpenAI()</text><text x="52" y="361" class="mono-small" text-anchor="start">response = client.responses.create(input=prompt, instructions=system_prompt)</text><text x="52" y="378" class="mono-small" text-anchor="start">print(response.output_text)</text>
+</svg>

@@ -1,17 +1,35 @@
 # Lecture 0 — Artificial Intelligence chapter
 
 > Part of **CS50x 2026** · Lecture 0: Scratch
-> Video: <https://youtu.be/UuIEbpQms8o> · Chapter starts at **2:24**
+> Video: <https://youtu.be/UuIEbpQms8o> · Chapter: **2:24 – 14:12**
+
+## Start here: what is a chatbot?
+
+A chatbot is a program that takes **text in** and produces **text out**.
+
+Under the hood, three things happen:
+
+1. Your program sends a **prompt** — the question or instruction.
+2. A **model** processes it. The model is a statistical pattern machine trained on huge amounts of text; it predicts a useful response.
+3. Your program receives the **response** and prints it.
+
+![A prompt goes into a model, which produces a response; a system prompt feeds instructions into the model](visuals/chatbot_flow.svg)
+
+*The pipeline: user prompt → model → response, with a system prompt shaping how the model behaves.*
+
+That is the whole idea. The rest of this chapter builds that pipeline in about ten lines of Python, then explains how CS50 expects you to use AI in the course.
+
+---
 
 ## Where this chapter sits
 
-The **Artificial Intelligence** chapter of Lecture 0 runs from **2:24 to 14:12**. It has three parts:
+The **Artificial Intelligence** chapter runs from **2:24 to 14:12**. It has three parts:
 
 1. **Framing** — why AI is "the elephant in the room," how it changes programming, and why fundamentals still matter.
-2. **A live demo** — building a working chatbot in ~10 lines of Python on top of OpenAI's API.
+2. **A live demo** — building a working chatbot on top of OpenAI's API.
 3. **The virtual rubber duck** — CS50.ai as an AI tutor, plus the course's AI policy.
 
-After 14:12 the next chapter, **Computer Science**, begins — it sets up representing information with zeros and ones (binary, ASCII, colors, images, video, audio), followed by algorithms and Scratch.
+After 14:12 the next chapter, **Computer Science**, begins — it sets up representing information with zeros and ones, followed by algorithms and Scratch.
 
 ### Chapter timeline (approximate)
 
@@ -53,9 +71,23 @@ Analogies used in the lecture:
 
 ## 2. The live demo: building your own chatbot
 
+### What is an API?
+
+An **API** (application programming interface) is a menu of operations that a service exposes.
+
+Think of a restaurant:
+
+- The **menu** lists what you can order.
+- You do not walk into the kitchen and cook.
+- You ask the waiter for an item; the kitchen does the work; food comes back.
+
+OpenAI's API is the menu. `client.responses.create(...)` is one item on it: "send a prompt to a model and give me the response." You do not build or train the model. You use it.
+
+The **client** is your program's connection to the service. Creating `client = OpenAI()` is like sitting down at the table and getting a waiter.
+
 ### Setup
 
-- **VS Code** — an **IDE** (integrated development environment): a text editor used in industry to write and run code. Like Notepad/TextEdit, but for code (no bold/underline).
+- **VS Code** — an **IDE** (integrated development environment): a text editor used in industry to write and run code. Like Notepad/TextEdit, but for code.
 - **Terminal** — the window at the bottom of VS Code where you type commands, e.g. `python chat.py`.
 - **Python** — the language used for the demo; files end in `.py`.
 
@@ -159,15 +191,38 @@ Ask "what is CS50?" again, and the answer is the normal description ending in **
 
 > The official lecture notes combine the two demos into a single system prompt — `"Limit your answer to one sentence. Pretend you're a cat."` — while the lecture demonstrated them one at a time.
 
+![A chat window: the user asks what CS50 is, then asks the model to pretend it is a cat; the reply ends in meow](visuals/chat_demo.gif)
+
+*The same program, two system prompts. The code did not change; the instructions did.*
+
 ### Why this demo matters
 
 - In **~10 lines of code**, you get a working chatbot — not all of which you understand yet, and that's the point of the course.
 - It uses the same primitives CS50 teaches (functions, variables, inputs/outputs) at a **higher level of abstraction**.
-- Code is an implementation of an **algorithm** — step-by-step instructions — and AI services are just another layer of abstraction you can build on (like compilers were).
+- Code is an implementation of an **algorithm** — step-by-step instructions — and AI services are just another layer of abstraction you can build on, like compilers were.
 
 ---
 
-## 3. Vocabulary introduced along the way
+## 3. The virtual rubber duck (CS50.ai)
+
+### Rubber-duck debugging
+
+A real programming tradition: keep a rubber duck (or any inanimate object) on your desk. When you're stuck on a bug and no human is available, **explain the problem out loud to the duck**. Verbalizing your confusion and organizing your thoughts often triggers the "light bulb" moment where you hear your own mistake — and solve it yourself.
+
+### CS50's virtual duck
+
+- CS50 gives you a **virtual duck**, built into the course tooling.
+- URLs: **cs50.ai** and **cs50.dev**.
+- It's designed to behave like a **good human tutor**: it knows CS, and it **leads you toward the solution without spoiling it** — much like a human tutor would.
+
+### Course policy on AI
+
+- CS50's [**Academic Honesty Policy**](https://cs50.harvard.edu/x/syllabus/#academic-honesty) prohibits the use of **any AI tool besides the CS50 Duck** — that means ChatGPT, Claude, Gemini, and similar tools are **not allowed**.
+- The **CS50 Duck** is allowed and encouraged — alongside humans: the instructor, TAs, and classmates.
+
+---
+
+## 4. Vocabulary introduced along the way
 
 | Term | Meaning |
 |---|---|
@@ -192,26 +247,68 @@ Ask "what is CS50?" again, and the answer is the normal description ending in **
 
 ---
 
-## 4. The virtual rubber duck (CS50.ai)
+## 5. Common confusions
 
-### Rubber-duck debugging
-
-A real programming tradition: keep a rubber duck (or any inanimate object) on your desk. When you're stuck on a bug and no human is available, **explain the problem out loud to the duck**. Verbalizing your confusion and organizing your thoughts often triggers the "light bulb" moment where you hear your own mistake — and solve it yourself.
-
-### CS50's virtual duck
-
-- CS50 gives you a **virtual duck**, built into the course tooling.
-- URLs: **cs50.ai** and **cs50.dev**.
-- It's designed to behave like a **good human tutor**: it knows CS, and it **leads you toward the solution without spoiling it** — much like a human tutor would.
-
-### Course policy on AI
-
-- CS50's [**Academic Honesty Policy**](https://cs50.harvard.edu/x/syllabus/#academic-honesty) prohibits the use of **any AI tool besides the CS50 Duck** — that means ChatGPT, Claude, Gemini, and similar tools are **not allowed**.
-- The **CS50 Duck** is allowed and encouraged — alongside humans: the instructor, TAs, and classmates.
+| Confusion | The fix |
+|---|---|
+| "The model is a database of facts." | It is a **statistical pattern machine**. It predicts text and can be confidently wrong. |
+| "The system prompt and user prompt are the same." | The **user prompt** is the question; the **system prompt** is standing behavior. |
+| "The API key is just a password I can share." | Keep it secret. It is tied to your account and can be abused if leaked. |
+| "The lecture's `chat.py` is homework I should run." | CS50 calls it illustrative and says **not to attempt to run it**; the environment is substantial. |
+| "AI makes fundamentals unnecessary." | AI is a tool. You still need to know what a good answer looks like and how to debug it. |
 
 ---
 
-## 5. Key takeaways
+## 6. Check yourself
+
+**1.** What are the three parts of the chatbot pipeline?
+
+<details>
+<summary>Answer</summary>
+
+**Prompt → model → response.** A system prompt can also feed instructions into the model.
+
+</details>
+
+**2.** What does `input()` do?
+
+<details>
+<summary>Answer</summary>
+
+It asks the human for text, waits for them to type, and **returns** what they typed.
+
+</details>
+
+**3.** What is a system prompt?
+
+<details>
+<summary>Answer</summary>
+
+Standing instructions that shape **how** the model behaves, separate from the user's question.
+
+</details>
+
+**4.** Which AI tool is allowed in CS50?
+
+<details>
+<summary>Answer</summary>
+
+Only the **CS50 Duck** (cs50.ai). Other AI tools are prohibited by the Academic Honesty Policy.
+
+</details>
+
+**5.** Why does CS50 say not to run the `chat.py` demo?
+
+<details>
+<summary>Answer</summary>
+
+It requires substantial environment configuration and an API key; it was shown **for illustrative purposes only**.
+
+</details>
+
+---
+
+## 7. Key takeaways
 
 1. AI is a **power tool and another abstraction layer** — you stand on the shoulders of others, but you must know how to assemble the building blocks.
 2. **Fundamentals still matter**: you stay the pilot; AI is the copilot.
@@ -221,7 +318,7 @@ A real programming tradition: keep a rubber duck (or any inanimate object) on yo
 
 ---
 
-## 6. Run the code yourself
+## 8. Run the code yourself
 
 ```bash
 pip install -r ../../../requirements.txt   # or: pip install openai

@@ -84,7 +84,7 @@ Every section of CS50's official Lecture 0 notes is represented in the repo:
 
 ## Run the chatbot demo
 
-> CS50 describes the lecture's `chat.py` as illustrative only and says not to attempt to run it; the versions here are a study reconstruction. See the [AI chapter notes](lecture-0-scratch/artificial-intelligence/README.md#6-run-the-code-yourself).
+> CS50 describes the lecture's `chat.py` as illustrative only and says not to attempt to run it; the versions here are a study reconstruction. See the [AI chapter notes](lecture-0-scratch/artificial-intelligence/README.md#8-run-the-code-yourself).
 
 ```bash
 pip install -r requirements.txt
