@@ -1,0 +1,10 @@
+Hello, World — CS50x 2026 Lecture 0 (Scratch)
+
+when green flag clicked
+say [hello, world]
+
+Notes:
+- "when green flag clicked" is an event (yellow Events category).
+- "say" is a function (purple Looks category).
+- The white oval is an argument/input; edit it to change the message.
+- The speech bubble is a side effect.

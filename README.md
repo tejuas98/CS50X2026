@@ -20,6 +20,7 @@ Chapter notes:
 - [Algorithms (55:23)](lecture-0-scratch/algorithms/README.md) — phone-book search, linear vs binary, big-O
 - [Pseudocode (1:04:45)](lecture-0-scratch/pseudocode/README.md) — phone-book steps, functions, conditionals, booleans, loops, compilers
 - [Scratch (1:14:09)](lecture-0-scratch/scratch/README.md) — MIT's visual language, IDE, sprites, stage coordinates, block categories
+- [Hello, World (1:18:15)](lecture-0-scratch/scratch/hello-world/README.md) — green flag, `say`, arguments, side effects
 
 ### Lecture 0 chapter map
 
@@ -93,7 +94,11 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── code/
     │       └── phonebook_pseudocode.txt
     └── scratch/
-        └── README.md
+        ├── README.md
+        └── hello-world/
+            ├── README.md
+            └── code/
+                └── hello_world.txt
 ```
 
 ## Sources
