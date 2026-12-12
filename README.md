@@ -19,6 +19,7 @@ Chapter notes:
 - [Representation (50:17)](lecture-0-scratch/representation/README.md) — video as frames, music as numbers, file formats, context
 - [Algorithms (55:23)](lecture-0-scratch/algorithms/README.md) — phone-book search, linear vs binary, big-O
 - [Pseudocode (1:04:45)](lecture-0-scratch/pseudocode/README.md) — phone-book steps, functions, conditionals, booleans, loops, compilers
+- [Scratch (1:14:09)](lecture-0-scratch/scratch/README.md) — MIT's visual language, IDE, sprites, stage coordinates, block categories
 
 ### Lecture 0 chapter map
 
@@ -87,10 +88,12 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── README.md
     ├── algorithms/
     │   └── README.md
-    └── pseudocode/
-        ├── README.md
-        └── code/
-            └── phonebook_pseudocode.txt
+    ├── pseudocode/
+    │   ├── README.md
+    │   └── code/
+    │       └── phonebook_pseudocode.txt
+    └── scratch/
+        └── README.md
 ```
 
 ## Sources
