@@ -2,7 +2,7 @@
 
 > Part of **CS50x 2026** · Lecture 0: Scratch
 > Video: <https://youtu.be/UuIEbpQms8o> · Chapter: **15:36 – 16:06**
-> Previous: [Computer Science](../computer-science/README.md) · Next: Binary (16:06)
+> Previous: [Computer Science](../computer-science/README.md) · Next: [Binary](../binary/README.md) (16:06)
 
 ## Overview
 

@@ -12,6 +12,7 @@ Chapter notes:
   - Demo code: [chat_v1 … chat_v4](lecture-0-scratch/artificial-intelligence/code/)
 - [Computer Science (14:12)](lecture-0-scratch/computer-science/README.md) — what CS is, computational thinking, input → black box → output, representation
 - [Unary (15:36)](lecture-0-scratch/unary/README.md) — base-1 counting, fingers, why it's limiting
+- [Binary (16:06)](lecture-0-scratch/binary/README.md) — bits, bytes, transistors, counting to 255
 
 ### Lecture 0 chapter map
 
@@ -66,7 +67,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │       └── chat_v4_cat_personality.py
     ├── computer-science/
     │   └── README.md
-    └── unary/
+    ├── unary/
+    │   └── README.md
+    └── binary/
         └── README.md
 ```
 
