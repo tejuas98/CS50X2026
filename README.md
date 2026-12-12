@@ -17,6 +17,7 @@ Chapter notes:
 - [Unicode (40:52)](lecture-0-scratch/unicode/README.md) — all languages and emoji, code points, why the same emoji looks different
 - [Color (44:57)](lecture-0-scratch/color/README.md) — RGB, pixels, 24-bit color, hex, why images are big
 - [Representation (50:17)](lecture-0-scratch/representation/README.md) — video as frames, music as numbers, file formats, context
+- [Algorithms (55:23)](lecture-0-scratch/algorithms/README.md) — phone-book search, linear vs binary, big-O
 
 ### Lecture 0 chapter map
 
@@ -81,7 +82,9 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
     │   └── README.md
     ├── color/
     │   └── README.md
-    └── representation/
+    ├── representation/
+    │   └── README.md
+    └── algorithms/
         └── README.md
 ```
 
