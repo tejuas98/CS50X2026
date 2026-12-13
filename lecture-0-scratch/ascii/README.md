@@ -377,6 +377,51 @@ It means the **number 65**. The same bits can represent a letter, a number, a co
 5. **Standard ASCII has 128 codes**, enough for English but not for the world — which is why Unicode comes next.
 6. **Bits have no built-in meaning.** Context decides whether they are text, a number, a color, or sound.
 
+## 14. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the numbers worth remembering.
+
+### The method
+
+**Character → bits**
+
+1. Look up the character's decimal code in the ASCII table.
+2. Convert that decimal to binary with the place values `128 64 32 16 8 4 2 1`.
+
+```text
+H -> 72 -> 64 + 8 -> 01001000
+```
+
+**Bits → character**
+
+1. Add the place values under the `1`s.
+2. Look the total up in the ASCII table.
+
+```text
+01001001 -> 64 + 8 + 1 = 73 -> I
+```
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| `A` | **65** = `01000001` |
+| `Z` | **90** |
+| `a` | **97** = `01100001` |
+| `z` | **122** |
+| Uppercase vs lowercase | **32** apart (the 32's bit) |
+| Digits `0`–`9` | **48–57** |
+| Space | **32** |
+| `!` | **33** |
+| ASCII codes | **128** (`0–127`), stored in 1 byte |
+| Control characters | **0–31** (newline 10, tab 9, carriage return 13) |
+
+### The one sentence
+
+> ASCII is an agreed table from numbers to characters: the machine stores the number, the program draws the character.
+
+> **Same bits, different meaning.** `01000001` is `A` in a text editor, `65` in a calculator, and part of a color in an image editor.
+
 ## What's next
 
 - **[Unicode](../unicode/README.md)** (40:52) — one standard for every writing system, plus emoji.
