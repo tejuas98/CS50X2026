@@ -296,6 +296,44 @@ One **dot of color** in an image — a single RGB triple in the grid.
 6. **The same bytes can be text or color.** Context — the file format and program — decides.
 7. **Images are big** because every pixel costs bytes; video is many images per second.
 
+## 11. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Take the three channel values, each from 0 to 255.
+2. Divide each by 16: the quotient is the first hex digit, the remainder the second.
+3. Write the three pairs together as `#RRGGBB`.
+
+```text
+72 = 4×16 + 8 -> 0x48
+73 = 4×16 + 9 -> 0x49
+33 = 2×16 + 1 -> 0x21
+rgb(72, 73, 33) -> #484921
+```
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Channels | 3: red, green, blue |
+| Each channel | 1 byte, 0 to 255 |
+| One color | 3 bytes = 24 bits |
+| Black | `0, 0, 0` = `#000000` |
+| White | `255, 255, 255` = `#FFFFFF` |
+| Red | `255, 0, 0` = `#FF0000` |
+| Yellow | `255, 255, 0` = `#FFFF00` |
+| One hex pair | 1 byte: `00` = 0, `FF` = 255 |
+| `HI!` pixel | `72, 73, 33` = `#484921` |
+| 1000 × 1000 image | ~3,000,000 bytes = ~3 MB |
+| Raw 4K photo | ~8.3 million pixels, ~25 MB |
+| Video | ~30 frames per second |
+
+### The one sentence
+
+> Three bytes make a color: 0 is none, 255 is full, and `#RRGGBB` is the same three bytes in hex.
+
 ## What's next
 
 - **[Representation](../representation/README.md)** (50:17) — video as sequences of images, music as numbers, and how file formats provide context.

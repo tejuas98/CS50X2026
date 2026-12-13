@@ -92,7 +92,73 @@ Every chapter in this lecture is one rung on that ladder. The bottom is a single
 
 ---
 
-## 6. What's next
+## 6. Revision card
+
+Every number from Lecture 0 on one screen. No exercises — just what to recall.
+
+### The ladder
+
+```text
+1 bit      2 values     0-1
+4 bits     16 values    0-15
+8 bits     256 values   0-255    = 1 byte
+16 bits    65,536       0-65,535
+32 bits    ~4.29 billion
+```
+
+Two formulas cover all of it:
+
+```text
+values = 2^n        largest = 2^n - 1
+```
+
+### Place values
+
+| Width | Place values |
+|---|---|
+| 4-bit | `8 4 2 1` |
+| 8-bit | `128 64 32 16 8 4 2 1` |
+
+### Text
+
+| Idea | Value |
+|---|---|
+| `A` | **65** = `01000001` |
+| `a` | **97** (uppercase + **32**) |
+| Character `0` | **48** |
+| Space | **32** |
+| ASCII | **128** codes |
+| Unicode | **1,114,112** code points; UTF-8 uses **1–4 bytes** |
+
+### Color and media
+
+| Idea | Value |
+|---|---|
+| One color | **3 bytes** = 24 bits |
+| One channel | **0–255** |
+| Possible colors | **16,777,216** |
+| Pure red | `255, 0, 0` = `#FF0000` |
+| Raw 1080p frame | ~**6.2 MB** |
+| 30 fps, raw | ~**186 MB** per second |
+| CD audio | **44,100** samples/s, 16-bit, stereo |
+
+### Algorithms and Scratch
+
+| Idea | Value |
+|---|---|
+| Linear search | `O(n)` |
+| Binary search | `O(log n)`, sorted data only |
+| 1,000 pages | ~**10** steps |
+| 1,000,000 items | ~**20** steps |
+| Scratch stage | **480 × 360**; x `-240..240`, y `-180..180` |
+
+### The one sentence
+
+> Everything is bits; standards decide what they mean; algorithms decide what they do.
+
+---
+
+## 7. What's next
 
 - **Week 1 — C**: the same building blocks in a text-based language, plus compilers, memory, and syntax.
 - Then arrays, algorithms, memory, data structures, Python, SQL, AI, web, and Flask.

@@ -320,6 +320,42 @@ Because the **algorithm is the idea**, independent of syntax. Each language is a
 6. Computers standardize **instructions** as well as data; a compiler translates readable code into those instructions.
 7. **Abstraction** lets each generation build on the last: bits → C → Python → libraries → applications.
 
+## 9. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Write each action as a plain-English line: pick up, open, look, call.
+2. Use `If`, `Else if`, `Else` for each fork; the first true branch wins.
+3. Make every question answerable yes or no.
+4. Use `Go back to line 3` for repetition, and add the final `Else` for not found.
+
+```text
+4   If person is on page
+5       Call person
+6   Else if person is earlier in book
+7       Open to middle of left half of book
+8       Go back to line 3
+```
+
+### Rules to remember
+
+| Idea | Value |
+|---|---|
+| Pseudocode | Human-readable steps; the computer cannot run it |
+| Phone-book program | 13 lines |
+| Four building blocks | functions, conditionals, boolean expressions, loops |
+| Boolean answers | 2: true or false, like 1 and 0 |
+| A loop needs | something that shrinks or stops it |
+| Missing final `Else` | can loop forever on a missing name |
+| `hello, world` in Python | one `print` line |
+| Compiler | translates one language into another |
+
+### The one sentence
+
+> Write the steps in plain English first; if you cannot say it clearly, you cannot code it clearly.
+
 ## What's next
 
 - **[Scratch](../scratch/README.md)** (1:14:09) — a graphical programming environment where these same building blocks are drag-and-drop puzzle pieces.

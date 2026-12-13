@@ -271,6 +271,36 @@ Because Scratch removes the **syntax barrier** and gives **immediate visual feed
 6. The **green flag** starts scripts and the **red stop sign** stops them.
 7. Scratch is a **stepping stone**: the same building blocks reappear in C and Python, where syntax is stricter but the logic is identical.
 
+## 10. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The idea in steps
+
+- Pick a **sprite**; the default is the orange cat.
+- Drag blocks from the palette; compatible **shapes** snap together.
+- Start the script with a **hat block**: `when green flag clicked`.
+- Click the **green flag** to run; the **red stop sign** stops everything.
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Stage center | `(0, 0)` |
+| x range | -240 (left) to 240 (right) |
+| y range | -180 (bottom) to 180 (top) |
+| Stage size | 480 × 360 |
+| Top / bottom | `(0, 180)` / `(0, -180)` |
+| x and y | x grows right; y grows up |
+| Events color | yellow |
+| Control color | orange |
+| Motion color | blue |
+| Scratch's age | about 20 years, from the MIT Media Lab |
+
+### The one sentence
+
+> Drag the blocks, snap the shapes, click the green flag; the logic underneath is the same as C and Python.
+
 ## What's next
 
 - **[Hello, World](hello-world/README.md)** (1:18:15) — your first script: the green flag, the `say` block, arguments, and side effects.

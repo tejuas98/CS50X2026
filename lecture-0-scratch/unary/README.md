@@ -149,6 +149,37 @@ Unary has **one symbol and no place values**. Binary has **two symbols and place
 3. It motivates **binary**: with two symbols and place values, computers can represent large numbers compactly.
 4. Representation is always a **choice** — and better representations unlock better problem solving.
 
+## 9. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Pick one symbol: a finger, a tally mark, a lit bulb.
+2. Repeat it once per unit; the value is the count of symbols.
+3. To go higher, add more symbols. There are no place values.
+
+```text
+13 -> •••••••••••••   (13 marks)
+13 -> 1101            (4 bits in binary)
+```
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Base | 1: a single symbol, repeated |
+| One hand in unary | 1 to 5 |
+| `n` in unary | `n` symbols |
+| 13 in unary | 13 marks |
+| 13 in binary | `1101`, 4 bits |
+| 255 in unary | 255 light bulbs |
+| 255 in binary | 8 bits |
+
+### The one sentence
+
+> Unary has one symbol and no place values: the value is simply how many marks you wrote.
+
 ## What's next
 
 - **[Binary](../binary/README.md)** (16:06 – 29:46) — base-2, bits, light bulbs, transistors, bytes, and counting up to 255.

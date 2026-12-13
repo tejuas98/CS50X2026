@@ -331,6 +331,32 @@ python code/chat_v1_hardcoded.py
 
 > Note: the code calls OpenAI's API, which requires an API key and a funded account. The demo from the lecture used `gpt-5`; you can change the `model` string to any model available to you.
 
+## 9. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The idea in steps
+
+- Send a **prompt**: the question or instruction.
+- A **model** processes it and predicts a response from patterns in text.
+- Receive the **response** and print it.
+- A **system prompt** rides along to shape how the model behaves.
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Chatbot pipeline | 3 parts: prompt -> model -> response |
+| Demo program | about 10 lines of Python |
+| Model in the demo | `gpt-5` |
+| Prompt layers | 2: user prompt and system prompt |
+| Cat system prompt | answer ends in `meow` |
+| Allowed AI tool in CS50 | the CS50 Duck only |
+
+### The one sentence
+
+> A chatbot is a prompt in, a model in the middle, and a response out; the system prompt sets the behavior.
+
 ## Files
 
 | File | Description |

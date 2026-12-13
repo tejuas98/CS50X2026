@@ -198,6 +198,33 @@ No. Programming is a tool used in computer science. CS is about information, alg
 3. Information must be **represented in an agreed-upon, standardized way**; computers do it with **zeros and ones**.
 4. This chapter is the bridge from "what AI lets you build" to "how everything actually works underneath" — which is what the rest of Lecture 0 covers.
 
+## 8. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The idea in steps
+
+- Start with the **input**: the problem or the data you are given.
+- Put it through the **black box**: the algorithm and the code that carries it out.
+- Get the **output**: the solution you wanted.
+- Agree on a **standard** for the bits, so every device reads them the same way.
+
+### Rules to remember
+
+| Idea | Value |
+|---|---|
+| Computer science | The study of information: how to represent it and how to process it |
+| Programming | A tool used in computer science, not the whole field |
+| Problem-solving model | input -> black box -> output |
+| Black box | The algorithm and its code |
+| The computer's alphabet | zeros and ones only |
+| Why zeros and ones | Electricity is reliably on or off |
+| Standards | Agreements about what a pattern of bits means |
+
+### The one sentence
+
+> Input goes in, the black box does the work, output comes out; computer science is learning to build that middle.
+
 ## What's next
 
 > CS50's official notes group this chapter together with Unary and Binary under the heading **"Computer Science and Problem Solving."** The video splits that material into separate chapters; this page follows the video's chapter boundaries.

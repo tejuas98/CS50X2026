@@ -267,6 +267,40 @@ The **program** and **file format** — the context. A text editor reads them as
 5. **File formats and programs provide context.** The same bytes can be text, color, video, or sound.
 6. **Abstraction lets us build upward**: bits → numbers → text/colors → images → video/sound.
 
+## 11. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Multiply width by height to get the pixels in one frame.
+2. Multiply by 3 bytes for a raw RGB pixel.
+3. Multiply by the frame rate for one second of video, then compress.
+
+```text
+1920 × 1080 = 2,073,600 pixels
+2,073,600 × 3 = 6,220,800 bytes ≈ 6.2 MB per frame
+6.2 MB × 30 = ~186 MB per second
+```
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Frame rate | ~30 fps; film often 24 |
+| 1080p frame | 1920 × 1080 = 2,073,600 pixels |
+| Raw 1080p frame | ~6.2 MB |
+| Raw 1080p video | ~186 MB per second |
+| CD-quality audio | 44,100 samples per second, 16 bits (2 bytes) |
+| Stereo | 2 channels |
+| Raw audio size | 176,400 bytes per second ≈ 10.6 MB per minute |
+| A note, lecture model | 3 numbers: frequency, duration, amplitude |
+| 255 | `11111111`, 8 bits |
+
+### The one sentence
+
+> Every medium is numbers plus an agreed interpretation: video is images, images are pixels, and a pixel is three bytes.
+
 ## What's next
 
 - **[Algorithms](../algorithms/README.md)** (55:23) — the phone-book problem, linear vs binary search, and big-O notation.

@@ -261,6 +261,38 @@ Yes. The first **128** code points are identical to ASCII, so old ASCII text is 
 5. **Emoji are characters, not images.** The platform's font decides how they look.
 6. **Unicode standardizes identity; fonts supply appearance.** That is why the same emoji can look different everywhere.
 
+## 10. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Find the character's **code point**: the number Unicode assigns it.
+2. Encode that number with **UTF-8**, which uses 1 to 4 bytes.
+3. Store the bytes; the platform's **font** draws the glyph.
+
+```text
+😂 -> U+1F602 (128,514) -> F0 9F 98 82 (4 bytes)
+```
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| Code space | `U+0000` to `U+10FFFF`, 1,114,112 code points |
+| Assigned so far | more than 150,000 characters |
+| ASCII inside Unicode | the first 128 code points, same numbers |
+| `A` | `U+0041` = 65 |
+| `é` | `U+00E9` = 233 |
+| `中` | `U+4E2D` = 20,013 |
+| `😂` | `U+1F602` = 128,514 |
+| `😂` in UTF-8 | `F0 9F 98 82`, 4 bytes |
+| UTF-8 width | 1 to 4 bytes per code point |
+
+### The one sentence
+
+> A code point is the character's identity; UTF-8 is how that number becomes bytes, and the font decides how it looks.
+
 ## What's next
 
 - **[Color](../color/README.md)** (44:57) — how to represent red, green, blue, and every shade in between with numbers.

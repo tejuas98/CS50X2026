@@ -272,6 +272,38 @@ No. Big-O ignores constant factors, so both are **`O(n)`**. The `n/2` version is
 6. **Correctness alone is not enough** — efficiency and good design matter.
 7. The choice of algorithm can matter more than the speed of the computer running it.
 
+## 10. Revision card
+
+A one-screen summary for revision. No exercises — just the method and the facts worth remembering.
+
+### The method
+
+1. Open the middle of the **sorted** book.
+2. If the name is there, you are done.
+3. If it comes earlier, keep the left half; if later, keep the right half.
+4. Repeat until one page is left; if the name is not there, quit.
+
+```text
+1000 -> 500 -> 250 -> 125 -> 63 -> 32 -> 16 -> 8 -> 4 -> 2 -> 1
+~10 steps, because 2^10 = 1024
+```
+
+### Rules to remember
+
+| Idea | Value |
+|---|---|
+| Linear search | `O(n)`: worst case = one check per item |
+| Two pages at a time | ~500 turns, still `O(n)`; double back one page |
+| Binary search | `O(log n)`: only on sorted data |
+| 1,000 pages, binary search | ~10 steps |
+| 1,000,000 items | ~20 binary checks vs 1,000,000 linear |
+| Doubling the input | 2x work for `O(n)`; 1 extra step for `O(log n)` |
+| Algorithm vs code | The idea vs one implementation of it |
+
+### The one sentence
+
+> Halve a sorted search space and 1,000 pages take about 10 steps, not 1,000.
+
 ## What's next
 
 - **[Pseudocode](../pseudocode/README.md)** (1:04:45) — writing the phone-book algorithm in human-readable steps, and meeting functions, conditionals, boolean expressions, and loops.
