@@ -115,6 +115,60 @@ CD-quality audio is **44,100 samples per second**, each sample **16 bits** (2 by
 
 That is why audio compression matters too. An MP3 throws away parts of the sound that human hearing is less likely to notice, shrinking the file dramatically.
 
+### Audio formats: what the bytes actually look like
+
+"MP3" is not a different kind of binary. Every audio file is zeros and ones; the **format** is the rulebook for decoding them.
+
+| Family | Example | What it stores | 3-minute song |
+|---|---|---|---|
+| Uncompressed | WAV | raw PCM samples | ~31.8 MB |
+| Lossless | FLAC | samples, packed tighter | ~16–22 MB |
+| Lossy | MP3, AAC, Opus | only what the ear notices | ~2–7 MB |
+
+**WAV (PCM).** Each sample records the wave's height. With 16-bit samples:
+
+```text
+2^16 = 65,536 heights, range -32,768 to +32,767
+12,345 = 0011 0000 0011 1001
+two bytes, little-endian: 39 30
+```
+
+The file is a header (`RIFF`, `fmt `, `data`) followed by thousands of 2-byte samples. In a hex editor you can see the samples directly.
+
+**MP3.** No raw samples. It groups 1,152 samples, transforms them, drops frequencies the ear is unlikely to notice, then compresses the rest:
+
+```text
+FF FB 90 64 ...  frame header
+... compressed data ...
+FF FB 90 64 ...  next frame
+```
+
+The decoder reconstructs an approximation. That is what makes it **lossy**.
+
+**The size math.**
+
+```text
+WAV:         44,100 × 2 bytes × 2 channels = 176,400 bytes/s
+             176,400 × 180 s = 31,752,000 bytes ≈ 31.8 MB
+
+MP3 128kbps: 128,000 bits/s ÷ 8 = 16,000 bytes/s
+             16,000 × 180 s = 2,880,000 bytes ≈ 2.9 MB
+```
+
+About **11× smaller**.
+
+| Format | Bitrate | 3-min size |
+|---|---:|---:|
+| WAV | 1,411 kbps | ~31.8 MB |
+| FLAC | ~700–900 kbps | ~16–22 MB |
+| MP3 | 320 kbps | ~7.2 MB |
+| MP3 | 128 kbps | ~2.9 MB |
+| AAC / Opus | 96–128 kbps | ~2–3 MB |
+
+From largest to smallest: WAV > FLAC > MP3 320 > MP3 128 > Opus 64.
+
+> **Key point:** compression changes the **rulebook**, not the **alphabet**. All of these are still bits.
+
 ---
 
 ## 4. Context decides what the bits mean
@@ -294,6 +348,9 @@ A one-screen summary for revision. No exercises — just the method and the fact
 | CD-quality audio | 44,100 samples per second, 16 bits (2 bytes) |
 | Stereo | 2 channels |
 | Raw audio size | 176,400 bytes per second ≈ 10.6 MB per minute |
+| 3-minute WAV | ~31.8 MB |
+| 3-minute MP3 (128 kbps) | ~2.9 MB, about 11× smaller |
+| Lossy audio | decodes to an approximation, not the original samples |
 | A note, lecture model | 3 numbers: frequency, duration, amplitude |
 | 255 | `11111111`, 8 bits |
 
