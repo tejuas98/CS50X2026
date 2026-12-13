@@ -27,25 +27,11 @@ This page is the recap that closes Lecture 0. It is not a separate video chapter
 
 ## 2. The whole lecture in one picture
 
-```
-AI as a new layer
-        ↑
-Scratch / C / Python        ← you are here
-        ↑
-pseudocode / algorithms     ← how to solve problems
-        ↑
-images, video, music        ← higher-level media
-        ↑
-colors (RGB)                ← three bytes per pixel
-        ↑
-text (ASCII / Unicode)      ← numbers mapped to characters
-        ↑
-numbers (binary / unary)    ← place values and bits
-        ↑
-0 and 1                     ← the computer's alphabet
-```
+![A ladder of Lecture 0 layers, from 0 and 1 up through numbers, text, color and media, algorithms, pseudocode, and Scratch, beside three recurring ideas: representation, algorithms, and abstraction](visuals/lecture0_ladder.svg)
 
-Each layer is built on the one below. **Representation** is how we store information; **algorithms** are how we process it; **abstraction** is how we manage the complexity.
+*Each layer is built on the ones below it. Representation stores the world as numbers; algorithms transform it; abstraction keeps it manageable.*
+
+Every chapter in this lecture is one rung on that ladder. The bottom is a single bit; the top is a Scratch project that moves, keeps score, and reacts to you.
 
 ---
 

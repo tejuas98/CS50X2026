@@ -2,6 +2,12 @@
 
 Notes, summaries, and demo code from **CS50x 2026** (Harvard University's introduction to computer science), organized by lecture.
 
+Chapters are written to be read on their own: intuition first, worked examples, common confusions, check-yourself questions with hidden answers, vocabulary, and key takeaways.
+
+## Visuals
+
+Every chapter embeds a static **SVG diagram** and an **animated GIF** from its own `visuals/` folder; the Summing Up recap adds a single lecture-wide diagram. The files are committed to the repo, so the notes render on GitHub with no JavaScript, build step, or separate website.
+
 ## Lectures
 
 ### Lecture 0 — Scratch
@@ -28,7 +34,7 @@ Chapter notes:
 - [Abstractions (1:33:51)](lecture-0-scratch/scratch/abstractions/README.md) — custom blocks, parameters, interface vs implementation
 - [Conditionals (1:37:55)](lecture-0-scratch/scratch/conditionals/README.md) — `forever`, `if`, boolean expressions, petting the cat
 - [Oscartime (1:40:05)](lecture-0-scratch/scratch/oscartime/README.md) — costumes, falling trash, collision, custom blocks, score variable
-- [Ivy's Hardest Game (1:51:59)](lecture-0-scratch/scratch/ivys-hardest-game/README.md) — keyboard movement, wall collision, Yale, MIT, homing enemies
+- [Ivy's Hardest Game (1:51:59)](lecture-0-scratch/scratch/ivys-hardest-game/README.md) — keyboard polling, one-pixel wall collision, autonomous bouncers, homing enemies, speed tuning
 - [Summing Up (recap)](lecture-0-scratch/summary/README.md) — the official end-of-lecture recap, chapter index, and key terms
 
 ### Lecture 0 chapter map
@@ -99,18 +105,25 @@ python lecture-0-scratch/artificial-intelligence/code/chat_v3_system_prompt.py
 ├── README.md
 ├── requirements.txt
 └── lecture-0-scratch/
-    ├── artificial-intelligence/   # notes + code/
-    ├── computer-science/
-    ├── unary/
-    ├── binary/
-    ├── ascii/                     # notes + full 128-code table
-    ├── unicode/
-    ├── color/
-    ├── representation/
-    ├── algorithms/
-    ├── pseudocode/                # notes + code/
-    ├── scratch/                   # hub + 7 subchapters, each with code/
-    └── summary/
+    ├── artificial-intelligence/   # notes + code/ + visuals/
+    ├── computer-science/          # notes + visuals/
+    ├── unary/                     # notes + visuals/
+    ├── binary/                    # notes + visuals/
+    ├── ascii/                     # notes + 128-code table + visuals/
+    ├── unicode/                   # notes + visuals/
+    ├── color/                     # notes + visuals/
+    ├── representation/            # notes + visuals/
+    ├── algorithms/                # notes + visuals/
+    ├── pseudocode/                # notes + code/ + visuals/
+    ├── scratch/                   # hub + visuals/
+    │   ├── hello-world/           # notes + code/ + visuals/
+    │   ├── hello-you/             # notes + code/ + visuals/
+    │   ├── meow/                  # notes + code/ + visuals/
+    │   ├── abstractions/          # notes + code/ + visuals/
+    │   ├── conditionals/          # notes + code/ + visuals/
+    │   ├── oscartime/             # notes + code/ + visuals/
+    │   └── ivys-hardest-game/     # notes + code/ + visuals/
+    └── summary/                   # recap + visuals/
 ```
 
 ## Sources

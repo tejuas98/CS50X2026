@@ -2,6 +2,7 @@
 
 > Part of **CS50x 2026** · Lecture 0: Scratch
 > Video: <https://youtu.be/UuIEbpQms8o> · Chapter: **2:24 – 14:12**
+> Next: [Computer Science](../computer-science/README.md) (14:12)
 
 ## Start here: what is a chatbot?
 

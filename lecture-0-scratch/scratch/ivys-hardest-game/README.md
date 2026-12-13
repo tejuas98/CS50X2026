@@ -19,7 +19,7 @@ None of those is a whole game by itself. Put the three sprites on one stage, add
 > Play the finished game: <https://scratch.mit.edu/projects/565742837>
 > Try the three building blocks: [Harvard](https://scratch.mit.edu/projects/577647301) · [Yale](https://scratch.mit.edu/projects/577647503) · [MIT](https://scratch.mit.edu/projects/577647729)
 
-The original project notes credit **Carlos Peña-Lobel**; CS50 adapted it in Fall 2021. The game is a useful case study because every piece is small enough to understand on its own.
+The [original project](https://scratch.mit.edu/projects/277536913) notes credit **Carlos Peña-Lobel**; CS50 adapted it in Fall 2021. The game is a useful case study because every piece is small enough to understand on its own.
 
 ---
 
