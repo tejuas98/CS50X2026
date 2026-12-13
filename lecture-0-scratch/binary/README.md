@@ -377,6 +377,67 @@ The result is 8, which needs 4 bits. With only 3 bits, it becomes **`000`** — 
 5. **Overflow** happens when the result does not fit in the available bits.
 6. Binary is the bottom layer: numbers → text → images → algorithms → AI.
 
+## 12. Revision card
+
+A one-screen summary for when you come back later. No exercises here — just the method and the numbers worth remembering.
+
+### The method
+
+**Binary → decimal**
+
+1. Write the place values under the bits, right to left.
+2. Ignore every column with a `0`.
+3. Add the values above the `1`s.
+
+```text
+1   1   0   1
+8   4   2   1
+= 8 + 4 + 1 = 13
+```
+
+**Decimal → binary**
+
+1. Find the largest place value that fits.
+2. Write `1` there, subtract it, and continue with the remainder.
+3. Write `0` wherever the place value does not fit.
+
+```text
+13 -> 8 fits  (remainder 5)
+   -> 4 fits  (remainder 1)
+   -> 2 does not fit
+   -> 1 fits
+= 1101
+```
+
+### Place values
+
+| Width | Place values |
+|---|---|
+| 4-bit | `8 4 2 1` |
+| 8-bit (1 byte) | `128 64 32 16 8 4 2 1` |
+
+### Numbers to remember
+
+| Idea | Value |
+|---|---|
+| 1 bit | 2 values: `0–1` |
+| 4 bits | 16 values: `0–15` |
+| 8 bits = 1 byte | 256 values: `0–255` |
+| Largest byte | `255` |
+| ASCII `A` | `65` = `01000001` |
+| RGB channel | 8 bits, `0–255` |
+| RGB red | `(255, 0, 0)`; 24 bits per pixel |
+| RGB colors | `16,777,216` |
+| Binary `10` | **2**, not ten |
+| Leading zeros | Do not change the value |
+| Overflow | The extra bit is lost; the value wraps |
+
+### The one sentence
+
+> Each position doubles to the left; `1` includes it, `0` skips it; add what you include.
+
+> **Why 255, not 256?** A byte has 256 patterns, but they start at 0, so the largest is 255.
+
 ## What's next
 
 - **[ASCII](../ascii/README.md)** (29:46) — how letters get mapped to numbers.
