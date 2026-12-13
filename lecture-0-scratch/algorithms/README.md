@@ -126,6 +126,53 @@ That is the whole argument for better algorithms. The computer does not get fast
 
 > **Good to know:** big-O notation ignores constant factors, so `O(n/2)` is formally the same as `O(n)`. The lecture writes `n/2` to emphasize that the second algorithm is genuinely twice as fast in practice. The important jump is from **linear** (`n`) to **logarithmic** (`log n`).
 
+### Logarithms without math
+
+Ignore the word for a moment. `log₂ n` answers one question:
+
+> **How many times can I cut `n` in half before I reach 1?**
+
+| n | Halving trail | `log₂ n` |
+|---|---|---:|
+| 8 | 8 → 4 → 2 → 1 | **3** |
+| 16 | 16 → 8 → 4 → 2 → 1 | **4** |
+| 1,000 | 1000 → 500 → … → 1 | **~10** |
+| 1,000,000 | 1000000 → … → 1 | **~20** |
+
+So when you see `log n`, read **"number of halvings."** Nothing more.
+
+That is also why doubling the input adds exactly **one** step:
+
+```text
+1,000 pages -> 10 halvings
+2,000 pages -> 11 halvings    (one extra cut at the start)
+```
+
+In computer science, `log` means `log₂` unless stated otherwise. Changing the base only changes a constant factor, and big-O ignores constants anyway.
+
+### Big-O without math
+
+Big-O is not a stopwatch and it is not a formula to evaluate. It is a **growth label**: what happens to the work when the input grows?
+
+The only test you need:
+
+> **Double the input. What happens to the work?**
+
+| Big-O | Read it as | Double the input → | Example |
+|---|---|---|---|
+| `O(1)` | fixed work | same | jump straight to a page |
+| `O(log n)` | halving | **+1 step** | binary search |
+| `O(n)` | one per item | **2× the work** | linear search |
+| `O(n²)` | every pair | **4× the work** | nested loops |
+
+Three rules keep it simple:
+
+1. **Ignore constants.** `O(2n)` and `O(n/2)` are both `O(n)`.
+2. **Keep the biggest term.** `O(n + 10)` is `O(n)`.
+3. **It is not seconds.** A fast laptop and a slow laptop have the same big-O — the shape of the curve is the same.
+
+No arithmetic required. Just keep asking the doubling question.
+
 ---
 
 ## 4. What "efficiency" means
@@ -298,6 +345,9 @@ A one-screen summary for revision. No exercises — just the method and the fact
 | 1,000 pages, binary search | ~10 steps |
 | 1,000,000 items | ~20 binary checks vs 1,000,000 linear |
 | Doubling the input | 2x work for `O(n)`; 1 extra step for `O(log n)` |
+| `log₂ n` | the number of halvings until you reach 1 |
+| Big-O is | a growth label, not seconds |
+| `O(1)` | fixed work, however big the input |
 | Algorithm vs code | The idea vs one implementation of it |
 
 ### The one sentence
